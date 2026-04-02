@@ -5,7 +5,7 @@ An interactive **3D Saturn simulation** built using **Three.js + MediaPipe**, wh
 ---
 
 ## 🚀 Live Demo
-👉 https://transcendent-griffin-10fc5a.netlify.app/
+👉 (https://3dsaturn.netlify.app/)
 
 ---
 
